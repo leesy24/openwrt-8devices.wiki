@@ -19,13 +19,21 @@ $ tar -xvf OpenWrt-8devices-SDK-v2.10-ar71xx-generic_gcc-5.3.0_musl-1.1.14.Linux
 $ cd OpenWrt-8devices-SDK-v2.10-ar71xx-generic_gcc-5.3.0_musl-1.1.14.Linux-x86_64/
 $ ln -s ../feeds/base/package/utils package/utils
 ```
+```
+$ wget http://downloads.openwrt.org/releases/18.06.1/targets/ar71xx/generic/openwrt-sdk-18.06.1-ar71xx-generic_gcc-7.3.0_musl.Linux-x86_64.tar.xz
+$ tar -xvf openwrt-sdk-18.06.1-ar71xx-generic_gcc-7.3.0_musl.Linux-x86_64.tar.xz
+$ cd openwrt-sdk-18.06.1-ar71xx-generic_gcc-7.3.0_musl.Linux-x86_64/
+$ ln -s ../feeds/base/package/utils package/utils
+```
 
-## 3. Modify feeds configuration for ser2net v3.2 package
+## 3. Modify feeds configuration for ser2net v3.2 or latest package
 ```
 $ vi feeds.conf.default
 src-git packages https://github.com/8devices/carambola2-new-packages.git^afe04ba51e533140ae8ce0b52c64e8e420506026
 ->
 src-git packages https://github.com/openwrt/packages.git^194ff8a6b3089518fdb3c106af6e46c88df2867b
+or
+src-git packages https://github.com/openwrt/packages.git
 ```
 
 ## 4. Prepare feeds
