@@ -18,7 +18,7 @@ $ cd OpenWrt-8devices-SDK-v2.10-ar71xx-generic_gcc-5.3.0_musl-1.1.14.Linux-x86_6
 $ ln -s ../feeds/base/package/utils package/utils
 ```
 
-## 3. Modify feeds configuration for latest ser2net package
+## 3. Modify feeds configuration for ser2net v3.2 package
 ```
 $ vi feeds.conf.default
 src-git packages https://github.com/8devices/carambola2-new-packages.git^afe04ba51e533140ae8ce0b52c64e8e420506026
