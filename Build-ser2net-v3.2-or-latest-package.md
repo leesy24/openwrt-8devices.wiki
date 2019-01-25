@@ -50,7 +50,7 @@ $ ./scripts/feeds install -a -p packages
 ## 5. Build ser2net package
 ```
 $ make package/feeds/packages/ser2net/compile V=99
-$ ls  bin/packages/mips_24kc/packages/ser2net_*
+$ ls bin/packages/mips_24kc/packages/ser2net_*
 bin/packages/mips_24kc/packages/ser2net_3.5.1-1_mips_24kc.ipk
 ```
 
