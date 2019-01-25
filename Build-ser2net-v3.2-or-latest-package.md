@@ -42,6 +42,10 @@ src-git packages https://git.openwrt.org/feed/packages.git
 $ ./scripts/feeds update -a
 $ ./scripts/feeds install -a
 ```
+```
+$ ./scripts/feeds update packages
+$ ./scripts/feeds install -a -p packages
+```
 
 ## 5. Build ser2net package
 ```
