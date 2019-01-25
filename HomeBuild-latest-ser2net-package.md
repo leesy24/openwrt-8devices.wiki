@@ -1,0 +1,42 @@
+Ref.:
+- https://wiki.openwrt.org/doc/howto/obtain.firmware.sdk
+- https://wiki.openwrt.org/doc/devel/feeds
+- https://dev.openwrt.org/ticket/13949
+- https://dev.openwrt.org/ticket/18552
+
+## 1. Install related packages
+```
+$ sudo apt-get install build-essential subversion libncurses5-dev zlib1g-dev gawk gcc-multilib flex git-core gettext libssl-dev
+$ sudo apt-get install ccache
+```
+
+## 2. Obtain SDK and patch
+```
+$ wget http://pkg.8devices.com/carambola2/v2.10/OpenWrt-8devices-SDK-v2.10-ar71xx-generic_gcc-5.3.0_musl-1.1.14.Linux-x86_64.tar.bz2
+$ tar -xvf OpenWrt-8devices-SDK-v2.10-ar71xx-generic_gcc-5.3.0_musl-1.1.14.Linux-x86_64.tar.bz2
+$ cd OpenWrt-8devices-SDK-v2.10-ar71xx-generic_gcc-5.3.0_musl-1.1.14.Linux-x86_64/
+$ ln -s ../feeds/base/package/utils package/utils
+```
+
+## 3. Modify feeds configuration for latest ser2net package
+```
+$ vi feeds.conf.default
+src-git packages https://github.com/8devices/carambola2-new-packages.git^afe04ba51e533140ae8ce0b52c64e8e420506026
+->
+src-git packages https://github.com/openwrt/packages.git
+```
+
+## 4. Prepare feeds
+```
+$ ./scripts/feeds update -a
+$ ./scripts/feeds install -a
+```
+
+## 5. Build ser2net package
+```
+$ make package/feeds/packages/ser2net/compile V=99
+$ ls bin/x86/packages/packages/ser2net_*
+bin/x86/packages/packages/ser2net_3.2-1_x86.ipk
+```
+
+## [End]
