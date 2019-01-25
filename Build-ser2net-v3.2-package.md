@@ -5,6 +5,7 @@ Ref.:
 - https://dev.openwrt.org/ticket/18552
 - https://sourceforge.net/p/ser2net/news/
 - https://github.com/openwrt/packages/commits/openwrt-18.06/net/ser2net
+- http://downloads.openwrt.org/releases/18.06.1/targets/ar71xx/generic/
 
 ## 1. Install related packages
 ```
