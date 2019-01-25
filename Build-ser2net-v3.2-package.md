@@ -3,6 +3,8 @@ Ref.:
 - https://wiki.openwrt.org/doc/devel/feeds
 - https://dev.openwrt.org/ticket/13949
 - https://dev.openwrt.org/ticket/18552
+- https://sourceforge.net/p/ser2net/news/
+- https://github.com/openwrt/packages/commits/openwrt-18.06/net/ser2net
 
 ## 1. Install related packages
 ```
