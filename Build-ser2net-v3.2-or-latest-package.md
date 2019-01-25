@@ -30,11 +30,11 @@ $ ln -s ../feeds/base/package/utils package/utils
 ## 3. Modify feeds configuration for ser2net v3.2 or latest package
 ```
 $ vi feeds.conf.default
-src-git packages https://github.com/8devices/carambola2-new-packages.git^afe04ba51e533140ae8ce0b52c64e8e420506026
+src-git packages https://git.openwrt.org/feed/packages.git^35e0b737ab496f5b51e80079b0d8c9b442e223f5
 ->
-src-git packages https://github.com/openwrt/packages.git^194ff8a6b3089518fdb3c106af6e46c88df2867b
+src-git packages https://git.openwrt.org/feed/packages.git^194ff8a6b3089518fdb3c106af6e46c88df2867b
 or
-src-git packages https://github.com/openwrt/packages.git
+src-git packages https://git.openwrt.org/feed/packages.git
 ```
 
 ## 4. Prepare feeds
