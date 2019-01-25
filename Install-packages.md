@@ -6,7 +6,8 @@ Ref.
 # opkg list | grep usb-serial | awk '{print $1}' | xargs opkg install
 # opkg remove --autoremove kmod-usb-serial-dmx_usb_module
 ```
-2. Install usb tools
+2. Install usb & eth tools
 ```
 # opkg install usbutils
+# opkg install ethtool
 ```
