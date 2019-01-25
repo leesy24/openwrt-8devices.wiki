@@ -6,6 +6,7 @@ Ref.:
 - https://sourceforge.net/p/ser2net/news/
 - https://github.com/openwrt/packages/commits/openwrt-18.06/net/ser2net
 - http://downloads.openwrt.org/releases/18.06.1/targets/ar71xx/generic/
+- https://askubuntu.com/questions/575505/glibcxx-3-4-20-not-found-how-to-fix-this-error
 
 ## 1. Install related packages
 ```
