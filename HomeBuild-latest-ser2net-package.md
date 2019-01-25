@@ -23,7 +23,7 @@ $ ln -s ../feeds/base/package/utils package/utils
 $ vi feeds.conf.default
 src-git packages https://github.com/8devices/carambola2-new-packages.git^afe04ba51e533140ae8ce0b52c64e8e420506026
 ->
-src-git packages https://github.com/openwrt/packages.git
+src-git packages https://github.com/openwrt/packages.git^194ff8a6b3089518fdb3c106af6e46c88df2867b
 ```
 
 ## 4. Prepare feeds
