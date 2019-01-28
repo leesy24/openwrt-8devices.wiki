@@ -11,13 +11,17 @@ Ref.:
 ## 1. Install related packages
 ```
 $ sudo apt-get install build-essential subversion libncurses5-dev zlib1g-dev gawk gcc-multilib flex git-core gettext libssl-dev
+...
 $ sudo apt-get install ccache
+...
 ```
 
 ## 2. Obtain SDK and patch
 ```
 $ wget http://pkg.8devices.com/rambutan/v2.9/OpenWrt-8devices-SDK-v2.9-ar71xx-nand_gcc-5.3.0_musl-1.1.14.Linux-x86_64.tar.bz2
+...
 $ tar -xvf OpenWrt-8devices-SDK-v2.9-ar71xx-nand_gcc-5.3.0_musl-1.1.14.Linux-x86_64.tar.bz2
+...
 $ cd OpenWrt-8devices-SDK-v2.9-ar71xx-nand_gcc-5.3.0_musl-1.1.14.Linux-x86_64/
 ```
 
@@ -32,12 +36,15 @@ src-git packages https://git.openwrt.org/feed/packages.git^21b9ac9706f856e05025d
 ## 4. Prepare feeds
 ```
 $ ./scripts/feeds update -a
+...
 $ ./scripts/feeds install -a
+...
 ```
 
 ## 5. Build ser2net package
 ```
 $ make package/feeds/packages/ser2net/compile V=99
+...
 $ ls bin/ar71xx/packages/packages/ser2net_*
 bin/ar71xx/packages/packages/ser2net_3.2-1_ar71xx.ipk
 ```
