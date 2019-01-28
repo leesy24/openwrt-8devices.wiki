@@ -46,7 +46,7 @@ $ ./scripts/feeds install -a
 $ make package/feeds/packages/ser2net/compile V=99
 ...
 $ ls bin/ar71xx/packages/packages/ser2net_*
-bin/ar71xx/packages/packages/ser2net_3.2-1_ar71xx.ipk
+bin/ar71xx/packages/packages/ser2net_3.3-1_ar71xx.ipk
 ```
 
 ## [End]
